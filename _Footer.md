@@ -1,0 +1,1 @@
+[Academic Notes](https://github.com/Kristal-Boltinn/academic-notes) · [English](https://github.com/Kristal-Boltinn/academic-notes/wiki/Home) · [简体中文](https://github.com/Kristal-Boltinn/academic-notes/wiki/Home-ZH) · [Issues](https://github.com/Kristal-Boltinn/academic-notes/issues) · [MIT license](https://github.com/Kristal-Boltinn/academic-notes/blob/main/LICENSE)
