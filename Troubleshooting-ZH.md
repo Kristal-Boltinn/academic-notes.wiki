@@ -32,4 +32,6 @@
 | PDF 导出失败 | 查看进度窗口和报告；确认图片已存入库、公式和字体可正常加载 |
 | 编号没有刷新 | 运行重建索引命令 |
 
-同一个插件可在桌面和 iPad 上安装。移动端提供数学环境、编号、跨文件引用、目录、外观设置和 HTML 快照；PDF 命令只在桌面版显示，使用 Obsidian 自带的 Electron。最低应用版本 1.9.0 表示 API 下限，不代表所有设备组合都已实机验收。目前移动端通过模拟 Obsidian 宿主和发布包无 Node／Electron 加载测试，仍需在真实 iPad 上确认。若社区插件目录尚未显示本插件，可等待目录条目更新，或把发布页的三个安装文件同步到库内 `.obsidian/plugins/academic-notes/` 后在 iPad 的社区插件设置中启用。
+同一个插件可在桌面和 iPad 上安装。移动端提供数学环境、编号、跨文件引用、目录、外观设置和 HTML 快照；PDF 命令只在桌面版显示，使用 Obsidian 自带的 Electron。最低应用版本 1.9.0 表示 API 下限，不代表所有设备组合都已实机验收。目前自动化覆盖包括模拟 Obsidian 宿主、发布包无 Node／Electron 加载和独立 WebKit 横／竖屏回归测试，仍需在真实 iPad 上确认。若社区插件目录尚未显示本插件，可等待目录条目更新，或把发布页的三个安装文件同步到库内 `.obsidian/plugins/academic-notes/` 后在 iPad 的社区插件设置中启用。
+
+可用合成的[移动端验收笔记](https://github.com/Kristal-Boltinn/academic-notes/blob/main/examples/mobile-acceptance.md)，在真实 iPad 应用内检查编辑、键盘切换及滑动。

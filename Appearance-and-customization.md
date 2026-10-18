@@ -74,3 +74,9 @@ Run **Share palettes and environments**, or use **Settings â†’ Academic Notes â†
 - Choose **Preview import**, inspect the entries and conflicts, then **Apply import**. Changing the input or conflict options requires another preview.
 
 Profiles contain only palettes, motifs, environment definitions, environment names and reference formats/defaults. They exclude notes, folder paths, diagnostics, PDF settings and KP preferences. Their format is versioned and validated; arbitrary CSS, unsupported fields, invalid colors or reserved environment IDs are rejected. Importing profiles never changes Markdown environment IDs in existing notes. If an imported definition reuses an existing ID, the selected conflict policy determines which definition those callouts use.
+
+## Custom-environment usage and retirement
+
+Select a custom environment and choose **View usages** to see the indexed note and block counts and open the relevant notes. **Delete environment** first shows this impact review; **Delete definition, keep notes** removes the definition, reference overrides and palette overrides after confirmation. The Markdown remains, but loses that definition's numbering and appearance. Excluded notes are not counted.
+
+Alternatively enable **Hide from insertion menu**, then save. Existing notes keep their environment numbering, rendering and references; only the quick-insert menu hides the environment. Uncheck it to restore the insertion entry. This state is included in shared profiles.

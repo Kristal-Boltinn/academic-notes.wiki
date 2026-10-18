@@ -24,3 +24,9 @@ For releases, update `package.json`, the lockfile, `manifest.json`, `versions.js
 ## Maintaining the documentation
 
 Keep README focused on project features. Maintain installation, syntax, settings and troubleshooting in this Wiki, updating the matching English and Chinese pages when behavior changes. The Wiki has its own Git repository: `https://github.com/Kristal-Boltinn/academic-notes.wiki.git`.
+
+## WebKit and mobile acceptance
+
+Development dependencies include Playwright and YAML test support; they are not bundled into the installed plugin. Install the test browser with `npx playwright install webkit` (Linux CI uses `--with-deps`), then run `npm run test:webkit`. The isolated synthetic host exercises portrait/landscape viewports, native-style title editing, selection and IME, KP and scroll stability, and the new workspace/diagram workflows. It uses no real vault.
+
+Use [mobile-acceptance.md](https://github.com/Kristal-Boltinn/academic-notes/blob/main/examples/mobile-acceptance.md) for real iPad acceptance. WebKit automation cannot reproduce every Obsidian WKWebView, on-screen keyboard or touch-momentum behavior.

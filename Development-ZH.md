@@ -24,3 +24,9 @@ npm run check:release
 ## 维护文档
 
 README 保留项目功能概览；安装、语法、设置和排错说明维护在本 Wiki。功能更新时同步修改对应的中英文页面。Wiki 使用独立 Git 仓库：`https://github.com/Kristal-Boltinn/academic-notes.wiki.git`。
+
+## WebKit 与移动端验收
+
+开发依赖增加了 Playwright 和 YAML 测试支持，它们不打包到用户安装的插件中。用 `npx playwright install webkit` 安装测试浏览器（Linux CI 使用 `--with-deps`），再运行 `npm run test:webkit`。独立的合成宿主覆盖横／竖屏视口、原生风格的标题编辑、选区与输入法事件、KP、滚动稳定性以及新增的工作流和交换图操作，不连接真实笔记库。
+
+真实 iPad 验收请用 [mobile-acceptance.md](https://github.com/Kristal-Boltinn/academic-notes/blob/main/examples/mobile-acceptance.md)。自动化 WebKit 仍不能完整复现 Obsidian WKWebView、屏幕键盘和触摸惯性。

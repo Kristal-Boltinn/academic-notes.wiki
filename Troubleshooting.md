@@ -30,4 +30,6 @@ The export progress window shows errors. Afterwards, open diagnostics and inspec
 | PDF export fails | Inspect progress and diagnostics; ensure local images, math, and fonts load correctly. |
 | Numbering is stale | Run the rebuild-index command. |
 
-The minimum app version is an API requirement, not a guarantee that every OS, theme, and plugin combination has been tested. Mobile support is checked with a mock Obsidian host and a no-Node/no-Electron load test of the release bundle; an actual iPad installation still needs acceptance testing. Native PDF access depends on Electron interfaces exposed by Obsidian desktop and should be retested after application updates.
+The minimum app version is an API requirement, not a guarantee that every OS, theme, and plugin combination has been tested. Mobile support is checked with a mock Obsidian host, a no-Node/no-Electron bundle load test, and isolated WebKit portrait/landscape regressions; an actual iPad installation still needs acceptance testing. Native PDF access depends on Electron interfaces exposed by Obsidian desktop and should be retested after application updates.
+
+Use the synthetic [mobile acceptance note](https://github.com/Kristal-Boltinn/academic-notes/blob/main/examples/mobile-acceptance.md) to check editing, keyboard changes and scrolling inside the actual iPad app.

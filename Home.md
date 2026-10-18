@@ -19,6 +19,6 @@ Installation, syntax, settings and troubleshooting. Start with Getting started a
 | [Privacy and permissions](https://github.com/Kristal-Boltinn/academic-notes/wiki/Privacy-and-permissions) | [隐私与权限](https://github.com/Kristal-Boltinn/academic-notes/wiki/Privacy-and-permissions-ZH) |
 | [Development and releases](https://github.com/Kristal-Boltinn/academic-notes/wiki/Development) | [开发与发布](https://github.com/Kristal-Boltinn/academic-notes/wiki/Development-ZH) |
 
-This guide covers Academic Notes **2.15.2** and requires Obsidian **1.9.0** or later. PDF printing is desktop-only; see Troubleshooting for platform and Beta-feature limits.
+This guide covers Academic Notes **2.15.3** and requires Obsidian **1.9.0** or later. PDF printing is desktop-only; see Troubleshooting for platform and Beta-feature limits.
 
 [Project](https://github.com/Kristal-Boltinn/academic-notes) · [Latest release](https://github.com/Kristal-Boltinn/academic-notes/releases/latest) · [Synthetic examples](https://github.com/Kristal-Boltinn/academic-notes/tree/main/examples) · [Report an issue](https://github.com/Kristal-Boltinn/academic-notes/issues)
