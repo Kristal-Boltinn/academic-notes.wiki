@@ -37,3 +37,6 @@
 - [开发与发布](https://github.com/Kristal-Boltinn/academic-notes/wiki/Development-ZH)
 
 </details>
+
+
+[LaTeX equation references and row numbering](LaTeX-equation-references)

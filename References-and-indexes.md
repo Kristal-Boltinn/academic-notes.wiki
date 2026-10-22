@@ -64,3 +64,6 @@ Only the region between `academic-notes:index:start` and `academic-notes:index:e
 The reference picker and `\ref` / `\tref` / `\eqref` suggestions now include environments without a block ID. **Add ID and insert reference** creates one unique native `^an-…` anchor on the selected target, then inserts the ordinary wikilink. It does not label the rest of the vault. Existing IDs are reused. Open unsaved buffers are respected; changed or ambiguous targets are rejected. If the origin changes during a cross-file write, the target ID is retained and you are asked to insert the reference again rather than overwrite your edits.
 
 Generated indexes record their last generation time. Reading view shows whether the saved list matches the current indexed content and provides a refresh button. Contents still update only on request.
+
+
+[LaTeX equation references and row numbering](LaTeX-equation-references)
