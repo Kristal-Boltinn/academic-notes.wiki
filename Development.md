@@ -30,3 +30,14 @@ Keep README focused on project features. Maintain installation, syntax, settings
 Development dependencies include Playwright and YAML test support; they are not bundled into the installed plugin. Install the test browser with `npx playwright install webkit` (Linux CI uses `--with-deps`), then run `npm run test:webkit`. The isolated synthetic host exercises portrait/landscape viewports, native-style title editing, selection and IME, KP and scroll stability, and the new workspace/diagram workflows. It uses no real vault.
 
 Use [mobile-acceptance.md](https://github.com/Kristal-Boltinn/academic-notes/blob/main/examples/mobile-acceptance.md) for real iPad acceptance. WebKit automation cannot reproduce every Obsidian WKWebView, on-screen keyboard or touch-momentum behavior.
+
+
+## One-command deployment (development version)
+
+Keep the checkout outside the vault. After installing dependencies, run:
+
+```sh
+npm run deploy -- --vault "path/to/test-vault"
+```
+
+Only the three plugin assets are copied; data.json is retained. Previous assets are backed up in the checkout under output/deploy-backups/. An open target vault with CLI enabled can reload automatically. Use --obsidian for an explicit CLI path or --no-reload to install only. A local ACADEMIC_NOTES_VAULT environment variable makes npm run deploy sufficient.

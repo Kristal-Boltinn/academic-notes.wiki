@@ -11,3 +11,5 @@
 - Save remote images to the vault first. Export does not download remote images or CSS. Obsidian's and other plugins' network behavior is outside this plugin's control.
 - Indexing and export do not rewrite notes. The add-ID, reference, environment and diagram commands edit the current note when invoked; rendered diagram edit/delete buttons update that diagram in the same note. Diagram data stays in the note's code block. TikZJax is an independently installed optional plugin; consult its documentation for its own permissions and behavior.
 - Creating or refreshing an academic index writes the selected index note, replacing only its marked generated region. Profile export saves selected appearance and environment settings; import updates plugin settings according to the previewed conflict policy.
+
+- Development update: enabled rename maintenance updates LaTeX paths and book chapter paths across vault Markdown through Obsidian APIs. Label renaming requires applying the displayed change preview. Reference previews show indexed content locally without uploading notes. The deployment script runs only in the development workspace, not in the installed plugin.

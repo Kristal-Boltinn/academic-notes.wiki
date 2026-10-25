@@ -30,3 +30,14 @@ README 保留项目功能概览；安装、语法、设置和排错说明维护�
 开发依赖增加了 Playwright 和 YAML 测试支持，它们不打包到用户安装的插件中。用 `npx playwright install webkit` 安装测试浏览器（Linux CI 使用 `--with-deps`），再运行 `npm run test:webkit`。独立的合成宿主覆盖横／竖屏视口、原生风格的标题编辑、选区与输入法事件、KP、滚动稳定性以及新增的工作流和交换图操作，不连接真实笔记库。
 
 真实 iPad 验收请用 [mobile-acceptance.md](https://github.com/Kristal-Boltinn/academic-notes/blob/main/examples/mobile-acceptance.md)。自动化 WebKit 仍不能完整复现 Obsidian WKWebView、屏幕键盘和触摸惯性。
+
+
+## 一键部署（开发版）
+
+源码仓库放在 vault 外。安装依赖后运行：
+
+```sh
+npm run deploy -- --vault "测试库路径"
+```
+
+只复制 main.js、manifest.json、styles.css，保留 data.json；旧文件备份在开发仓库的 output/deploy-backups/。Obsidian 已运行、目标库已打开并启用 CLI 时会自动重载；可用 --obsidian 指定 CLI，或 --no-reload 仅安装。可设置本机环境变量 ACADEMIC_NOTES_VAULT 简化为 npm run deploy。

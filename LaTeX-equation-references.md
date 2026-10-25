@@ -50,8 +50,13 @@ Notes without row labels retain block-level numbering. `split` and `multline` re
 
 ## Inserting references
 
-Use **Insert theorem, equation or figure reference** or the reference suggestions. Inside `$$`, insertion uses `\eqref` for equations and `\ref` for other targets; prose uses wikilinks. Row labels are separate selectable targets. Selecting an unlabelled block creates a native block ID only for that target, with the existing unsaved-edit protections.
+Use **Insert theorem, equation or figure reference** or the reference suggestions. Inside `$...$` or `$$...$$`, insertion uses `\eqref` for equations and `\ref` for other targets; prose uses wikilinks. Row labels are separate selectable targets. Selecting an unlabelled block creates a native block ID only for that target, with the existing unsaved-edit protections.
 
 ## Scope
 
-Inline `$...$` LaTeX reference rendering is not supported in this release. Use display math or prose references. Native Obsidian navigation without the plugin cannot resolve synthetic LaTeX labels. PDF printing remains desktop-only; the references and HTML export work on mobile.
+The development version supports inline `$...$` LaTeX references. Define targets in display equations or with native block IDs. Native Obsidian navigation without the plugin cannot resolve synthetic LaTeX labels. PDF printing remains desktop-only; the references and HTML export work on mobile.
+
+
+## Inline references (development version, not yet released)
+
+Write `By $\eqref{eq:energy}$, the conclusion follows.` Inline references participate in referenced-only equation numbering and retain cross-file HTML/PDF links. Reading view and inactive Live Preview resolve them; active editing keeps the source command.

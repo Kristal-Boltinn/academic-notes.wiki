@@ -67,3 +67,14 @@ Generated indexes record their last generation time. Reading view shows whether 
 
 
 [LaTeX equation references and row numbering](LaTeX-equation-references)
+
+
+## Rename maintenance and reference previews (development version)
+
+**Maintain academic references after rename** is enabled by default under Numbering and references. Renaming a Markdown note or folder updates LaTeX paths and `phb-book.files`, including relative outgoing paths when the source note moves. Native note-link renaming remains controlled by Obsidian. YAML comments, chapter titles and unrelated properties are retained. Disable this option if you prefer to manage these paths yourself.
+
+Use **Rename an academic label** in the command palette, or **Rename label** in a preview. Choose a target, enter a new label, and select **Preview changes**. The preview lists affected notes and before/after lines. **Apply changes** updates the declaration plus wikilinks, Markdown links and LaTeX references; code examples and comments are excluded. Native IDs use letters, digits and hyphens; LaTeX-only labels also allow Unicode letters/digits, colons, dots and underscores. Duplicate names are rejected. **Undo rename** remains available in the same dialog if the affected content has not changed. Close and reopen the command to rename another target.
+
+The operations inspect Markdown notes across the vault, including notes excluded from the normal numbering index. Open editor buffers take precedence. A stale preview is rejected; a mid-operation conflict rolls back completed writes when their contents still match, and reports any concurrently edited notes needing review.
+
+Enable **Reference preview** under Numbering and references. On desktop, hover or focus on a rendered reference; Escape or the close button dismisses the card. On mobile, tap to preview, then choose **Open target** or **Open in new tab**. Desktop clicks and Ctrl/Cmd-click retain direct navigation. The preview lists incoming references from the current index (up to 50 locations). Theorem snippets are bounded; long equations and image/diagram targets can be opened in the note. Turning the option off restores direct mobile taps. Previewing does not modify Markdown.
