@@ -62,7 +62,7 @@ Markdown 链接：[复合映射定理](第一章.md#^thm-composition)
 [LaTeX 公式引用与逐行编号](LaTeX-equation-references-ZH)
 
 
-## 改名维护与引用预览（开发版，尚未发布）
+## 改名维护与引用预览（2.15.5）
 
 “编号与引用默认值”中的“改名时维护学术引用”默认开启。Markdown 笔记或文件夹改名后，插件更新 LaTeX 路径和 `phb-book.files`；移动来源笔记时，也会调整其中的相对引用。普通笔记链接仍由 Obsidian 自身的设置管理。YAML 注释、章节标题和其他属性会保留；不需要自动维护时可关闭该选项。
 

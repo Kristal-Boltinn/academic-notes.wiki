@@ -32,7 +32,7 @@ README 保留项目功能概览；安装、语法、设置和排错说明维护�
 真实 iPad 验收请用 [mobile-acceptance.md](https://github.com/Kristal-Boltinn/academic-notes/blob/main/examples/mobile-acceptance.md)。自动化 WebKit 仍不能完整复现 Obsidian WKWebView、屏幕键盘和触摸惯性。
 
 
-## 一键部署（开发版）
+## 一键部署（2.15.5）
 
 源码仓库放在 vault 外。安装依赖后运行：
 

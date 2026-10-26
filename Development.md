@@ -32,7 +32,7 @@ Development dependencies include Playwright and YAML test support; they are not 
 Use [mobile-acceptance.md](https://github.com/Kristal-Boltinn/academic-notes/blob/main/examples/mobile-acceptance.md) for real iPad acceptance. WebKit automation cannot reproduce every Obsidian WKWebView, on-screen keyboard or touch-momentum behavior.
 
 
-## One-command deployment (development version)
+## One-command deployment (2.15.5)
 
 Keep the checkout outside the vault. After installing dependencies, run:
 

@@ -54,9 +54,9 @@ Use **Insert theorem, equation or figure reference** or the reference suggestion
 
 ## Scope
 
-The development version supports inline `$...$` LaTeX references. Define targets in display equations or with native block IDs. Native Obsidian navigation without the plugin cannot resolve synthetic LaTeX labels. PDF printing remains desktop-only; the references and HTML export work on mobile.
+Version 2.15.5 supports inline `$...$` LaTeX references. Define targets in display equations or with native block IDs. Native Obsidian navigation without the plugin cannot resolve synthetic LaTeX labels. PDF printing remains desktop-only; the references and HTML export work on mobile.
 
 
-## Inline references (development version, not yet released)
+## Inline references (2.15.5)
 
 Write `By $\eqref{eq:energy}$, the conclusion follows.` Inline references participate in referenced-only equation numbering and retain cross-file HTML/PDF links. Reading view and inactive Live Preview resolve them; active editing keeps the source command.

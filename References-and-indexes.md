@@ -69,7 +69,7 @@ Generated indexes record their last generation time. Reading view shows whether 
 [LaTeX equation references and row numbering](LaTeX-equation-references)
 
 
-## Rename maintenance and reference previews (development version)
+## Rename maintenance and reference previews (2.15.5)
 
 **Maintain academic references after rename** is enabled by default under Numbering and references. Renaming a Markdown note or folder updates LaTeX paths and `phb-book.files`, including relative outgoing paths when the source note moves. Native note-link renaming remains controlled by Obsidian. YAML comments, chapter titles and unrelated properties are retained. Disable this option if you prefer to manage these paths yourself.
 
