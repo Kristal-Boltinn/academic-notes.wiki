@@ -78,3 +78,13 @@ Use **Rename an academic label** in the command palette, or **Rename label** in 
 The operations inspect Markdown notes across the vault, including notes excluded from the normal numbering index. Open editor buffers take precedence. A stale preview is rejected; a mid-operation conflict rolls back completed writes when their contents still match, and reports any concurrently edited notes needing review.
 
 Enable **Reference preview** under Numbering and references. On desktop, hover or focus on a rendered reference; Escape or the close button dismisses the card. On mobile, tap to preview, then choose **Open target** or **Open in new tab**. Desktop clicks and Ctrl/Cmd-click retain direct navigation. The preview lists incoming references from the current index (up to 50 locations). Theorem snippets are bounded; long equations and image/diagram targets can be opened in the note. Turning the option off restores direct mobile taps. Previewing does not modify Markdown.
+
+## Grouped reference suggestions (development version)
+
+Type `\ref`, `\eqref` or `\tref` to show suggestions. `\ref` searches all academic targets; `\eqref` filters equations and `\tref` filters theorem-like callouts. Start typing a title or label to search directly, or choose **This file**, a folder or a note to open the reference browser. This file appears when the current scope contains matching targets from the current note.
+
+The browser keeps its own search field and path. Choose folders and notes with a click/tap or Enter; use **Back** or **All notes** to change scope. File names retain `.md`, so a note and a folder with the same name remain distinct. Escape or closing the window cancels without editing the note. Browsing does not create undo entries. Only selecting a final target replaces the original reference query. If the source note changes or its editor switches to another note while browsing, insertion is rejected before modifying a target.
+
+Within a note, targets use document order by default. Enable **Prefer manually numbered reference suggestions** under **Numbering and references** to put manual numbers first; exact label matches remain ahead of incidental matches. The command-palette reference picker retains its existing flat search.
+
+In `$...$` and `$$...$$`, choosing an equation inserts `\eqref{...}` and other environments use `\ref{...}`. Prose uses ordinary wikilinks. Existing row labels and callout-title block IDs are preserved; ambiguous labels are rejected rather than silently selected.
