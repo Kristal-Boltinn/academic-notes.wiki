@@ -79,7 +79,7 @@ The operations inspect Markdown notes across the vault, including notes excluded
 
 Enable **Reference preview** under Numbering and references. On desktop, hover or focus on a rendered reference; Escape or the close button dismisses the card. On mobile, tap to preview, then choose **Open target** or **Open in new tab**. Desktop clicks and Ctrl/Cmd-click retain direct navigation. The preview lists incoming references from the current index (up to 50 locations). Theorem snippets are bounded; long equations and image/diagram targets can be opened in the note. Turning the option off restores direct mobile taps. Previewing does not modify Markdown.
 
-## Grouped reference suggestions (development version)
+## Grouped reference suggestions (2.15.6)
 
 Type `\ref`, `\eqref` or `\tref` to show suggestions. `\ref` searches all academic targets; `\eqref` filters equations and `\tref` filters theorem-like callouts. Start typing a title or label to search directly, or choose **This file**, a folder or a note to open the reference browser. This file appears when the current scope contains matching targets from the current note.
 

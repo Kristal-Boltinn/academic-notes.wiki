@@ -19,7 +19,7 @@
 | [隐私与权限](https://github.com/Kristal-Boltinn/academic-notes/wiki/Privacy-and-permissions-ZH) | [Privacy and permissions](https://github.com/Kristal-Boltinn/academic-notes/wiki/Privacy-and-permissions) |
 | [开发与发布](https://github.com/Kristal-Boltinn/academic-notes/wiki/Development-ZH) | [Development and releases](https://github.com/Kristal-Boltinn/academic-notes/wiki/Development) |
 
-本指南对应 Academic Notes **2.15.5**。最低支持 Obsidian **1.9.0**；PDF 导出仅限桌面版，其他平台和 Beta 功能的范围见排错页面。
+本指南对应 Academic Notes **2.15.6**。最低支持 Obsidian **1.9.0**；PDF 导出仅限桌面版，其他平台和 Beta 功能的范围见排错页面。
 
 [项目首页](https://github.com/Kristal-Boltinn/academic-notes) · [最新版本](https://github.com/Kristal-Boltinn/academic-notes/releases/latest) · [合成示例](https://github.com/Kristal-Boltinn/academic-notes/tree/main/examples) · [反馈问题](https://github.com/Kristal-Boltinn/academic-notes/issues)
 
