@@ -88,3 +88,9 @@ The browser keeps its own search field and path. Choose folders and notes with a
 Within a note, targets use document order by default. Enable **Prefer manually numbered reference suggestions** under **Numbering and references** to put manual numbers first; exact label matches remain ahead of incidental matches. The command-palette reference picker retains its existing flat search.
 
 In `$...$` and `$$...$$`, choosing an equation inserts `\eqref{...}` and other environments use `\ref{...}`. Prose uses ordinary wikilinks. Existing row labels and callout-title block IDs are preserved; ambiguous labels are rejected rather than silently selected.
+
+## Nested references and previews (2.15.7)
+
+Labels inside nested callouts now target the owning environment, including title-line IDs. On desktop, plain hover in Live Preview shows the plugin card when native Page preview requires Ctrl/Cmd; modifier hover can use native preview. Nested theorem-family previews reconstruct their callout frame. Mobile tap-to-preview remains available.
+
+In the reference-preview settings, the row-only multi-line equation preview option is enabled by default. A reference to a labelled row previews that row; disable the option to show the complete equation block. Unlabelled targets fall back to the whole block.
